@@ -142,7 +142,7 @@ whitedog/
 ## Python
 
 #### Coding Style
-- Read our [Python Development Guide](https://git.ved.com.vn/Foody/Foody/wikis/python-development-guide)
+- Read our [Python Development Guide](https://github.com/dat07cs/notes/wiki/Python-Development-Guide)
 - Proper line break to differentiate between different sections of a `function`.
 - When you copy code from the internet, make sure to convert the code to follow our coding style as well. Remember to use tabs instead of spaces as indent when copying code as well.
 
