@@ -19,7 +19,7 @@ whitedog/
 │   └── ...
 ├── commonlib/	# library shared by this project
 │   ├── constant.py	# constants and enumerations
-│   ├── models.py	# databse models
+│   ├── models.py	# database models
 │   └── ...
 ├── admin/	# admin site
 │   ├── templates/	# html templates
@@ -57,7 +57,7 @@ whitedog/
 ## Database
 
 #### Database Design
-- Check our [Database Design Guide](https://git.ved.com.vn/EntryTask/General/wikis/database-design-guide), here are some highlights.
+- Check our [Database Design Guide](Database-Design-Guide), here are some highlights.
 	- Naming convention.
 	- INT should be unsigned if negative values are not required.
 	- Time data should always be stored as UNSIGNED INT timestamps to reduce overhead and time zone complications.
