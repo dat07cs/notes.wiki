@@ -20,7 +20,7 @@ Design a suitable database schema and a set of API endpoints based on the descri
 
 + Each API documented should clearly state the request and response structure, and all possible response / error cases.
 + The database schema should be prepared in the form of SQL `CREATE TABLE` statements.
-+ Please follow the guideline in [Python Development Guide](python-development-guide). If you're not sure why we have these practices, you can think about it ;) then look for your mentor for clarification.
++ Please follow the guideline in [Python Development Guide](Python-Development-Guide). If you're not sure why we have these practices, you can think about it ;) then look for your mentor for clarification.
 
 ### b. API Server Implementation
 
